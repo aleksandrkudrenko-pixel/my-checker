@@ -1,4 +1,0 @@
-trojan://7e9facb8-b5e1-4a00-8295-2bf6e2e60a70@de01.node.qixi.best:443?path=%2Fdownload&security=tls&insecure=0&host=de01.node.qixi.best&fp=firefox&type=ws&allowInsecure=0&sni=de01.node.qixi.best#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
-trojan://gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB@msl-fl-100.marshonet.store:8228?security=tls&sni=msl-fl-100.marshonet.store&fp=chrome&alpn=h2&type=grpc&serviceName=trgrpc#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
-trojan://gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB@msl-fl-100.marshonet.store:8228?type=grpc&headerType=none&security=tls&encryption=none&sni=msl-fl-100.marshonet.store&fp=edge&alpn=h2&serviceName=trgrpc&mode=gun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
-trojan://yM4H6JypewQe2ELEdoR9cxV-aoyM53rP@185.86.147.19:9444?security=tls&sni=vkc9.secured-by-tenzo.sbs&alpn=http%2F1.1&fp=edge#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D%20VK
