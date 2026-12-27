@@ -1,5 +1,0 @@
-trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=android#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5B%2ACIDR%5D
-trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B%2ACIDR%5D
-trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=edge#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5B%2ACIDR%5D
-trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B%2ACIDR%5D
-trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=safari#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5B%2ACIDR%5D
